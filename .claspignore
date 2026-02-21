@@ -1,0 +1,7 @@
+# Ignore everything
+**/**
+
+# Allow only dist/ contents (clasp pushes from rootDir)
+!dist/**
+!dist/appsscript.json
+!dist/code.js
